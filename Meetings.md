@@ -14,7 +14,7 @@ ___
     * A general app that is highly customizable to fit people’s needs. Liduina will not only be a mobile app but also a web application in order to make the input of information easier.
     * We’d like to create an app using the newest technologies. Both for ourselves to learn of these new techniques but also to serve as an example for colleagues and peers.
     * Xamarin forms is probably easiest to use now for the mobile app because we can ‘capture’ three platforms with one codebase.
-    * What next?
+* What next?
     * Registration
         * Has been made (sort of) but it’s not very good…
     * UX
@@ -24,20 +24,20 @@ ___
         * APIs are good but authentication is a bitch…
         * Using Azure ServiceBus to process requests
 * How?
-        * A team of seven people, both developers and non-developers
-        * (Maybe) using Xamarin Testcloud to automate testing
-            * Need to look into costs
-        * As a matter of fact, need to look into costs for the entire back end. In addition to this, we should think about how we will fund the entire back end and come up with a business case accordingly
-        * Tasks
-            * Figure out how to release form GitHub to Azure and HockeyApp; Create ServiceBus; Develop some sort of marketing/business strategy
-            * Focus on UX (wireframes together with Roelant)
-            * Finish PowerPoint and publish to Wiki; Translation; Create Core solution
-            * Implement Outlook and Gmail APIs for clearing calendars but could use help with authentication
-            * Create screens
-            * Figure out how to block incoming calls and messages; Figure out automated testing
-            * Figure out a way to send emails, including variables such as names and dates
-        * Conduct
-            * Feature branches for everyone!
-            * Can’t commit to master branch unless already committed to another branch
-            * Everyone should help out keeping content on GitHub up to date
-            * Try to produce the least amount of shit possible
+    * A team of seven people, both developers and non-developers
+    * (Maybe) using Xamarin Testcloud to automate testing
+        * Need to look into costs
+    * As a matter of fact, need to look into costs for the entire back end. In addition to this, we should think about how we will fund the entire back end and come up with a business case accordingly
+    * Tasks
+        * Figure out how to release form GitHub to Azure and HockeyApp; Create ServiceBus; Develop some sort of marketing/business strategy
+        * Focus on UX (wireframes together with Roelant)
+        * Finish PowerPoint and publish to Wiki; Translation; Create Core solution
+        * Implement Outlook and Gmail APIs for clearing calendars but could use help with authentication
+        * Create screens
+        * Figure out how to block incoming calls and messages; Figure out automated testing
+        * Figure out a way to send emails, including variables such as names and dates
+    * Conduct
+        * Feature branches for everyone!
+        * Can’t commit to master branch unless already committed to another branch
+        * Everyone should help out keeping content on GitHub up to date
+        * Try to produce the least amount of shit possible
