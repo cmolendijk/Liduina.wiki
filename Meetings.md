@@ -1,5 +1,5 @@
 # Meetings
-###### This is the place where we will give you insides in what we have discussed in our meetings. These our the raw notes and the elaboration of these items can be found in the issues.
+###### This is the place where we give you insight into what we discussed at our meetings. These our the raw notes and the elaboration of these items can be found in the issues.
 
 ___
 
