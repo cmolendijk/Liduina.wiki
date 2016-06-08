@@ -30,7 +30,7 @@ ___
     * As a matter of fact, need to look into costs for the entire back end. In addition to this, we should think about how we will fund the entire back end and come up with a business case accordingly
     * Tasks
         * Figure out how to release form GitHub to Azure and HockeyApp; Create ServiceBus; Develop some sort of marketing/business strategy
-        * Focus on UX (wireframes together with Roelant)
+        * Focus on UX
         * Finish PowerPoint and publish to Wiki; Translation; Create Core solution
         * Implement Outlook and Gmail APIs for clearing calendars but could use help with authentication
         * Create screens
