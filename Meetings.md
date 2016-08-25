@@ -2,6 +2,30 @@
 ###### This is the place where we give you insight into what we discussed at our meetings. These our the raw notes and the elaboration of these items can be found in the issues.
 
 ___
+## Feature & Progress meeting August 24 2016
+* Discussed architecture design where the App (frontend) communicates with the Backend which in turn handles request using an Azure Service Bus
+    * App
+        * Xamarin Forms
+        * Initially Android only
+    * Backend
+        * API
+        * .NET Core
+        * MVC6
+    * Azure Service Bus
+* We've also decided to rewrite the entire project from scratch so as to improve quality
+* Tasks
+    * Write communication between App and Backend
+    * Fix registration
+        * Using OAuth
+    * Create button management
+        * Users should be able to create buttons for different scenarios, depending on their condition
+    * Create functionality to clear schedule
+        * Using the Service Bus 
+    * Create way to put phone in silence mode
+    * Create E-mail template
+    * Release to Azure and HockeyApp
+
+___
 
 ## Feature & Progress meeting June 7 2016
 * History
@@ -41,27 +65,3 @@ ___
         * Can’t commit to master branch unless already committed to another branch
         * Everyone should help out keeping content on GitHub up to date
         * Try to produce the least amount of shit possible
-
-___
-## Feature & Progress meeting August 24 2016
-* Discussed architecture design where the App (frontend) communicates with the Backend which in turn handles request using an Azure Service Bus
-    * App
-        * Xamarin Forms
-        * Initially Android only
-    * Backend
-        * API
-        * .NET Core
-        * MVC6
-    * Azure Service Bus
-* We've also decided to rewrite the entire project from scratch so as to improve quality
-* Tasks
-    * Write communication between App and Backend
-    * Fix registration
-        * Using OAuth
-    * Create button management
-        * Users should be able to create buttons for different scenarios, depending on their condition
-    * Create functionality to clear schedule
-        * Using the Service Bus 
-    * Create way to put phone in silence mode
-    * Create E-mail template
-    * Release to Azure and HockeyApp
