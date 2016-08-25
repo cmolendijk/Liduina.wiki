@@ -59,7 +59,7 @@ ___
     * Fix registration
         * Using OAuth
     * Create button management
-        * Users should be able to create buttons for different scenario, depending on their condition
+        * Users should be able to create buttons for different scenarios, depending on their condition
     * Create functionality to clear schedule
         * Using the Service Bus 
     * Create way to put phone in silence mode
