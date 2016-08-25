@@ -3,7 +3,7 @@
 
 ___
 
-## Feature & Progress meeting june 7 2016
+## Feature & Progress meeting June 7 2016
 * History
     * After brainstorming, Liduina was settled on as an idea to enter in the MS Hackathon. The app was supposed to help people who have MS to cancel their appointments, clear their schedules, ask for help with the push of a single button, and such. Not only would the app have to support people with MS, but it would also have to enable those people with caregivers.
     * Ideas were offered during the MS Hackathon by people who helped to organize the event. Such as the opportunity for students who were following courses to become an official MS caregiver to register themselves as volunteers to help people who use the app.
@@ -41,3 +41,26 @@ ___
         * Can’t commit to master branch unless already committed to another branch
         * Everyone should help out keeping content on GitHub up to date
         * Try to produce the least amount of shit possible
+
+___
+## Feature & Progress meeting August 24 2016
+* Discussed architecture design where the App (frontend) communicates with the Backend which in turn handles request using an Azure Service Bus
+    * App
+        * Xamarin Forms
+        * Initially Android only
+    * Backend
+        * API
+        * .NET Core
+        * MVC6
+    * Azure Service Bus
+* We've also decided to rewrite the entire project from scratch so as to improve quality
+* Tasks
+    * Write communication between App and Backend
+    * Fix registration
+        * Using OAuth
+    * Create button management
+    * Create functionality to clear schedule
+        * Using the Service Bus 
+    * Create way to put phone in silence mode
+    * Create E-mail template
+    * Release to Azure and HockeyApp
