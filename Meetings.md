@@ -2,6 +2,25 @@
 ###### This is the place where we give you insight into what we discussed at our meetings. These our the raw notes and the elaboration of these items can be found in the issues.
 
 ___
+## Minutes Mini Meeting, Sept 2nd 2016
+Sandra van Dijk (SvD) & Roelant Dieben (RD)
+
+* Discussed the architecture of handling requests for actions that are fired from the API backend throught the Azure Servicebus.
+
+From a high-level perspective we aim to do the following:  
+  * API is triggered with a button and session id where the session id identifies and authenticates the user  
+  * API does DB call, inventorizing which actions should fire  
+  * For each action the API queues an actionrequest (actionTypeEnum (calendar, e-mail, etc), buttonActionId, buttonActionParameters) on the service bus
+  * The service bus routes the action request to the relevant queue by payload content (actionTypeEnum)  
+  * An Azure Function per actionType listens to the relevant queue and requests all payload data that is needed to process the action and queues a specific providerActionRequest  
+  * The service bus routes the action request to the relevant queue by payload content (providerActionEnum)  
+  * An Azure Function per providerAction listens to the relevant queue and processes the action (i.e. clearing calendar or sending e-mail), logging the end result  
+	
+TODO  
+  * research how payload routing works with the Azure Servicebus (SvD)
+  * research how Azure Functions realize efficient database access (RD)  
+
+___
 ## Feature & Progress meeting August 24 2016
 * Discussed architecture design where the App (frontend) communicates with the Backend which in turn handles request using an Azure Service Bus
     * App
