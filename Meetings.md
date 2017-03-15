@@ -2,7 +2,7 @@
 ###### This is the place where we give you insight into what we discussed at our meetings. These our the raw notes and the elaboration of these items can be found in the issues.
 
 ___
-## Minutes Mini Meeting, Sept 2nd 2016
+## Minutes Mini Meeting, March 15nd 2016
 Christiaan Molendijk (CM) & Johannes Oenema (JO) & Marc van Santen (MvS) & Sandra van Dijk (SvD) & Roelant Dieben (RD)
 
 Agreements:
