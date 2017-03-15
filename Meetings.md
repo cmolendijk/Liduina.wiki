@@ -3,6 +3,17 @@
 
 ___
 ## Minutes Mini Meeting, Sept 2nd 2016
+Christiaan Molendijk (CM) & Johannes Oenema (JO) & Marc van Santen (MvS) & Sandra van Dijk (SvD) & Roelant Dieben (RD)
+
+Agreements:
+* 27 March 2017 CM sends to everybody the architecture,
+* 3 April 2017 JO and SvD are going to meet to work together on making the agenda Functions,
+* 3 April 2017 MvS sends first draft of user interface design to everybody,
+* 24 April 2017 RD commits Angular2 boilerplate with a button,
+* 24 April 2017 JO and SvD commit two Azure Functions to clean calendars; Outlook, Google Calendar,
+* 24 April 2017 20:30 Skype meeting to discuss progress.
+___
+## Minutes Mini Meeting, Sept 2nd 2016
 Sandra van Dijk (SvD) & Roelant Dieben (RD)
 
 * Discussed the architecture of handling requests for actions that are fired from the API backend throught the Azure Servicebus.
