@@ -1,6 +1,31 @@
 In this part of our wiki we share all of our documentation about the architecture of our application. Including all the choices we have made during the development of Liduina.
 
-### Main technologies
+### Summary
+[1. The Big Picture](#1-the-big-picture)
+[2. Communication between App and Back-end](#2-communication-between-app-and-back-end)
+[3. Back-end Security](#3-back-end-security)
+[4. Functions](#4-functions)
+[  4.1. Register App](#4.1-register-app)
+[  4.2. Register Buttons](#4.2-register-buttons)
+[  4.3. Clear Appointments](#4.3-clear-appointments)
+[5. Technologies](#4-technologies)
+  
+## 1 The big picture
+This section describes the big picture of the Liduina app.
+  
+## 2 Communication between App and Back-end
+  
+## 3 Back-end Security
+  
+## 4 Functions
+  
+### 4.1 Register App
+  
+### 4.2 Register Buttons
+  
+### 4.3 Clear Appointments
+
+## 5 Technologies
 **Back-end**
 * .NET Core
 * C#
@@ -11,6 +36,3 @@ In this part of our wiki we share all of our documentation about the architectur
 * Angular 2
 * SystemJS
 * Typescript
-
-### The big picture
-This section describes the big picture of the Liduina app.
