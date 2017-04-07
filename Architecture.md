@@ -13,9 +13,15 @@ In this part of our wiki we share all of our documentation about the architectur
 ## 1 The big picture
 This section describes the big picture of the Liduina app.
   
+  
+  
 ## 2 Communication between App and Back-end
   
+  
+  
 ## 3 Back-end Security
+  
+  
   
 ## 4 Functions
   
@@ -24,7 +30,9 @@ This section describes the big picture of the Liduina app.
 ### 4.2 Register Buttons
   
 ### 4.3 Clear Appointments
-
+  
+  
+  
 ## 5 Technologies
 **Back-end**
 * .NET Core
