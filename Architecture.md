@@ -1,6 +1,6 @@
 In this part of our wiki we share all of our documentation about the architecture of our application. Including all the choices we have made during the development of Liduina.  
   
-**_This document and the code of Liduina are under continuous changes. We will do our utmost best to keep this document and the code in sync. Unfortunately, we can not guarantee this!_**  
+> **_This document and the code of Liduina are under continuous changes. We will do our utmost best to keep this document and the code in sync. Unfortunately, we can not guarantee this!_**  
 
 ### Summary
 1. [The Big Picture](#1-the-big-picture)  
