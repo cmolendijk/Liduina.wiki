@@ -21,15 +21,15 @@ The app will know as minimal as possible about the functionality that it can pre
 All calls to the back-end will be asynchroon.
   
 ### 1.1 Communication between App and back-end
+This section describes the default communication between the Liduina app and the back-end.
+
+![Communication overview picture](https://github.com/cmolendijk/Liduina/blob/master/Documentation/DrawIO/Communication-App-BackEnd.jpg?raw=true)
+
 Communication between te app and the back-end goes through an Representational state transfer (REST) webservice. This will be an ASP.NET Core 1.1 MVC Aplication. The application will be build conforming the REST standards. Therefor it will implement fucntionality through the GET, POST, PUT and DELETE functions.  
   
 The communication will take place through default defined messages. Below are the request and response message defined in Json and C#.
   
 #### 1.1.1 Request Message
-This section describes the default communication between the Liduina app and the back-end.
-
-![Communication overview picture](https://github.com/cmolendijk/Liduina/blob/master/Documentation/DrawIO/Communication-App-BackEnd.jpg?raw=true)
-
 When the app request something of the back-end it will be implemented with a POST method. The message the app sends to the back-end will always have the same format. Below is te default message.
 **JSON:**  
 ```json
