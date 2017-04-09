@@ -11,6 +11,8 @@ In this part of our wiki we share all of our documentation about the architectur
 2.3. [Clear Appointments](#23-clear-appointments)  
 3. [Technologies](#3-technologies)
   
+____
+  
 ## 1 The big picture
 This section describes the big picture of the Liduina app.  
   
@@ -122,9 +124,11 @@ public class Response<TData>
 By making Response having a generic data type we have the opportunity to override this when needed. All function errors (like 'Could not find button') will be given back as a message in the ErrorMessage list. All technical errors (like 'Could not connect to the database') will result in a HTTP 500 error.
   
 ### 1.2 Back-end API, conductor & services
-The Linduina back-end exist of minimal three parts. 
+The Linduina back-end exist of minimal three parts. Below is the default request & response trought the three parts.
   
 ![Api Conductor & services overview picture](https://github.com/cmolendijk/Liduina/blob/master/Documentation/DrawIO/API-Conductor-Services.jpg?raw=true)
+
+_* Out-of-the-box Azure functionality._
   
 #### 1.2.1 API
 The first part is the API. The API receives all the requests and validate them. If the request is valid it send a message to the conductor. Only with data request it will reach out to the correct cache or responsible service to response directly.  
@@ -137,6 +141,8 @@ The services are separated services responsible for a small part of the applicat
 All actions will be validated before execution.
 All communication between the App and the back-end will be over HTTPS. 
   
+____
+  
 ## 2 Functions
   
 ### 2.1 Register App
@@ -144,6 +150,8 @@ All communication between the App and the back-end will be over HTTPS.
 ### 2.2 Register Buttons
   
 ### 2.3 Clear Appointments
+  
+____
   
 ## 3 Technologies
 **Back-end**
