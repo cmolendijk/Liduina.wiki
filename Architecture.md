@@ -17,8 +17,8 @@ This section describes the big picture of the Liduina app.
 ![Big overview picture](https://github.com/cmolendijk/Liduina/blob/master/Documentation/DrawIO/Big-Picture.jpg?raw=true)
   
 As you see the user communicates trough a mobile device. All actions that the user can do will be processed at the back-end. If necessary the back-end will communicate with external providers like Google calendar or Microsoft Office 365.  
-The app will now as minimal as possible about the functionality that it can preform. All businesses logic and communication with external providers will be done through the back-end.
-All calls to the back-end will be asynchroon. This in effort to minimize the idle time of the app.
+The app will know as minimal as possible about the functionality that it can preform. All businesses logic and communication with external providers will be done through the back-end.
+All calls to the back-end will be asynchroon.
   
 ### 1.1 Communication between App and back-end
   
