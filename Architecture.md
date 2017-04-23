@@ -181,6 +181,6 @@ ____
 
 **Mobile app**
 * Cordova
-* Angular 2
+* Angular 4
 * SystemJS
 * Typescript
